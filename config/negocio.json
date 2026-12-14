@@ -1,0 +1,29 @@
+{
+  "nombre": "Clínica Dental Sonrisa",
+  "descripcion": "Clínica dental en Escuintla (negocio de ejemplo)",
+  "zonaHorariaUtcMin": -360,
+  "duracionCitaMin": 30,
+  "diasParaAgendar": 7,
+  "minutosAnticipacion": 60,
+  "horario": {
+    "lun": ["08:00", "17:00"],
+    "mar": ["08:00", "17:00"],
+    "mie": ["08:00", "17:00"],
+    "jue": ["08:00", "17:00"],
+    "vie": ["08:00", "17:00"],
+    "sab": null,
+    "dom": null
+  },
+  "almuerzo": ["12:00", "13:00"],
+  "servicios": [
+    { "id": "limpieza", "nombre": "Limpieza dental", "precio": "Q250", "descripcion": "Limpieza profunda y revisión" },
+    { "id": "consulta", "nombre": "Consulta general", "precio": "Q150", "descripcion": "Evaluación y diagnóstico" },
+    { "id": "relleno", "nombre": "Relleno (resina)", "precio": "Desde Q300", "descripcion": "Tratamiento de caries" },
+    { "id": "blanqueamiento", "nombre": "Blanqueamiento", "precio": "Q1,200", "descripcion": "Blanqueamiento en clínica" },
+    { "id": "extraccion", "nombre": "Extracción", "precio": "Desde Q350", "descripcion": "Extracción simple" }
+  ],
+  "direccion": "4a. Calle 3-20, Zona 1, Escuintla",
+  "ubicacion": { "lat": 14.3009, "lng": -90.7858 },
+  "telefonoAtencion": "Escribe *humano* y te atiende una persona",
+  "mensajeBienvenida": "¡Hola{nombre}! 👋 Soy el asistente virtual de *{negocio}*. ¿En qué te puedo ayudar?"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-bot-citas",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp para agendar citas con la API oficial de WhatsApp Cloud (Meta). Incluye simulador web para probarlo sin cuenta de Meta.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["whatsapp", "bot", "citas", "whatsapp-cloud-api", "express"],
+  "author": "Daniel Morales",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
